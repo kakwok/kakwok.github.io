@@ -133,6 +133,17 @@
 
 # ---------------------------------------------------------------- computing
 
+- date: 2026-12
+  authors: J. Duarte et al.
+  title: >-
+    Fast Machine Learning for Science: A Community Vision
+  ref: arXiv:2612.37467
+  arxiv: "2612.37467"
+  doi: null
+  inspire: 3247379
+  domain: computing
+  tags: [computing, ml]
+
 - date: 2025-05
   authors: M. Atif et al.
   title: >-
